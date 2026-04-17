@@ -37,4 +37,4 @@ Berikut adalah tampilan dari aplikasi yang telah dijalankan:
 5. Jalankan aplikasi di Emulator atau Perangkat Android (Minimal API 26).
 
 ---
-© 2024 Ilhan Miptah Fauzi - 2241008
+© 2026 Ilhan Miptah Fauzi - 2241008
